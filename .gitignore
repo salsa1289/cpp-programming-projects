@@ -1,0 +1,10 @@
+*.o
+*.exe
+*.elf
+*.hex
+/build/
+/bin/
+/obj/
+growth
+pointers
+shapes
